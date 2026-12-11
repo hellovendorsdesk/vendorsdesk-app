@@ -4,31 +4,41 @@ export function PrivacyPolicyPage() {
     return (
         <div style={{ maxWidth: '900px', margin: '0 auto', padding: '3.5rem 5%', background: '#0d121f', borderRadius: '24px', border: '1px solid rgba(255, 255, 255, 0.12)', boxShadow: '0 25px 60px -15px rgba(0, 0, 0, 0.8)', marginTop: '2rem', marginBottom: '4rem' }}>
             <h1 style={{ fontFamily: 'Outfit', fontSize: '2.4rem', fontWeight: 800, color: '#ffffff', marginBottom: '0.5rem', letterSpacing: '-0.02em' }}>Privacy Policy</h1>
-            <p style={{ color: '#64748b', fontSize: '0.85rem', marginBottom: '2rem' }}>Last Updated: August 2026</p>
+            <p style={{ color: '#64748b', fontSize: '0.85rem', marginBottom: '2rem' }}>Last Updated: December 2026</p>
             
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem', color: '#94a3b8', lineHeight: '1.7', fontSize: '0.95rem' }}>
                 <section>
                     <h2 style={{ fontSize: '1.3rem', fontWeight: 700, color: '#ffffff', marginBottom: '0.5rem' }}>1. Introduction</h2>
-                    <p>At VendorsDesk (vendorsdesk.in), protecting your privacy and business confidentiality is our highest priority. This policy details how we handle user data when using our catalog variation generator, rate optimizer, P&L settlement calculator, and label cropper tools.</p>
+                    <p>At VendorsDesk (vendorsdesk.in), protecting your privacy and business confidentiality is our highest priority. This policy details how we handle user data when using our web utilities and the <strong style={{ color: '#ffffff' }}>VendorsDesk — Ecom AI</strong> Chrome Extension.</p>
                 </section>
 
                 <section>
                     <h2 style={{ fontSize: '1.3rem', fontWeight: 700, color: '#ffffff', marginBottom: '0.5rem' }}>2. Data We Collect</h2>
                     <ul style={{ paddingLeft: '1.25rem', marginTop: '0.35rem' }}>
-                        <li><strong style={{ color: '#ffffff' }}>Account Details:</strong> Name, Email Address, and encrypted authentication tokens.</li>
-                        <li><strong style={{ color: '#ffffff' }}>Usage & Tool Metadata:</strong> Query history, uploaded Excel P&L settlement files, and catalog variation parameters.</li>
-                        <li><strong style={{ color: '#ffffff' }}>Payment Logs:</strong> Transaction timestamps and payment IDs processed via Cashfree Payments (we do NOT store credit card details or bank PINs).</li>
+                        <li><strong style={{ color: '#ffffff' }}>Account &amp; License Details:</strong> Name, Email Address, 10-digit Mobile Number, City, License Key, and one-way SHA-256 <code>hardware_id</code> for 1-PC license validation.</li>
+                        <li><strong style={{ color: '#ffffff' }}>Usage &amp; Tool Metadata:</strong> Query history, locally processed CSV/Excel settlement files, and catalog variation parameters.</li>
+                        <li><strong style={{ color: '#ffffff' }}>Payment Logs:</strong> Transaction timestamps and payment IDs processed via payment gateways (we do NOT store credit card details or bank PINs).</li>
                     </ul>
                 </section>
 
                 <section>
-                    <h2 style={{ fontSize: '1.3rem', fontWeight: 700, color: '#ffffff', marginBottom: '0.5rem' }}>3. Data Confidentiality & Encryption</h2>
-                    <p>All payload communications are encrypted using SSL/TLS 256-bit protocols. We never share, sell, or disclose your supplier catalog credentials, revenue figures, or SKU margin details to third parties.</p>
+                    <h2 style={{ fontSize: '1.3rem', fontWeight: 700, color: '#ffffff', marginBottom: '0.5rem' }}>3. Data Confidentiality &amp; Encryption</h2>
+                    <p>All payload communications are encrypted using SSL/TLS protocols. We never sell, rent, or disclose your supplier catalog credentials, AI API keys, revenue figures, or SKU margin details to third parties or ad networks.</p>
                 </section>
 
                 <section>
-                    <h2 style={{ fontSize: '1.3rem', fontWeight: 700, color: '#ffffff', marginBottom: '0.5rem' }}>4. Contact Us</h2>
-                    <p>If you have any privacy inquiries, reach out to our privacy compliance team at <strong style={{ color: '#38bdf8' }}>hellovendorsdesk@gmail.com</strong>.</p>
+                    <h2 style={{ fontSize: '1.3rem', fontWeight: 700, color: '#ffffff', marginBottom: '0.5rem' }}>4. VendorsDesk — Ecom AI Chrome Extension (Limited Use)</h2>
+                    <ul style={{ paddingLeft: '1.25rem', marginTop: '0.35rem' }}>
+                        <li><strong style={{ color: '#ffffff' }}>Local BYOK AI &amp; Memory:</strong> Your AI API keys (Gemini, OpenAI, OpenRouter, NVIDIA, Groq, Ollama local <code>localhost</code>, or optional custom endpoints), saved seller presets, and chat history stay strictly in <code>chrome.storage.local</code>. Requests go directly from Chrome to your selected AI provider.</li>
+                        <li><strong style={{ color: '#ffffff' }}>Supported Marketplace Pages:</strong> On user-initiated scans/fills across Meesho, Flipkart, Amazon, eBay, Etsy, Shopify, and optionally approved store domains, DOM controls are read/filled only on command, and buyer PII is masked locally prior to CSV/tab audit summarization.</li>
+                        <li><strong style={{ color: '#ffffff' }}>Meesho Session Checks:</strong> Active cookies strictly on <code>meesho.com</code> are checked locally inside Chrome solely for seller-initiated shipping rate simulation and are never sent to external third parties.</li>
+                        <li><strong style={{ color: '#ffffff' }}>Chrome Web Store Compliance:</strong> Use of browser APIs adheres to the Chrome Web Store User Data Policy, including Limited Use requirements. Dedicated extension policy: <a href="/ecom-ai-privacy-policy.html" style={{ color: '#38bdf8', textDecoration: 'underline' }}>ecom-ai-privacy-policy.html</a>.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2 style={{ fontSize: '1.3rem', fontWeight: 700, color: '#ffffff', marginBottom: '0.5rem' }}>5. Contact Us</h2>
+                    <p>If you have any privacy inquiries or data deletion requests, reach out to our privacy compliance team at <strong style={{ color: '#38bdf8' }}>hellovendorsdesk@gmail.com</strong>.</p>
                 </section>
             </div>
         </div>
