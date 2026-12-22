@@ -62,7 +62,7 @@
   <main class="container">
     <span class="badge">Chrome Extension Privacy Policy</span>
     <h1>VendorsDesk — Ecom AI</h1>
-    <p class="meta"><strong>Effective Date:</strong> December 11, 2026 &nbsp;|&nbsp; <strong>Extension Version:</strong> 1.0.0 &nbsp;|&nbsp; <strong>Publisher:</strong> VendorsDesk</p>
+    <p class="meta"><strong>Effective Date:</strong> December 22, 2026 &nbsp;|&nbsp; <strong>Extension Version:</strong> 1.0.5 &nbsp;|&nbsp; <strong>Publisher:</strong> VendorsDesk</p>
 
     <p>
       This Privacy Policy describes how the <strong>VendorsDesk — Ecom AI</strong> Chrome extension ("Extension") handles user account registration, local AI settings, saved business presets, and active seller marketplace interactions.
@@ -89,6 +89,9 @@
       <li>
         <strong>Local CSV &amp; Canvas Image Processing:</strong> Uploaded CSV/TSV reports and product image variations (borders/badges rendered via HTML5 Canvas) are processed locally inside Chrome.
       </li>
+      <li>
+        <strong>User-Initiated Failure &amp; Diagnostic Reports (Optional):</strong> Only when you explicitly click a <em>"Send Report"</em> button after a failed action or error, the Extension captures redacted diagnostic context (extension version, platform hint, URL path with query parameter values stripped, error reason, visible alert notices, and structural DOM control metadata such as tag, ID, name, role, CSS classes, and aria labels — strictly excluding API keys, passwords, cookies, form input values, emails, phone numbers, GSTIN/PAN, and customer/order table contents) and submits it to our Google Apps Script diagnostic log solely to improve marketplace compatibility. Nothing is collected or sent automatically in the background.
+      </li>
     </ul>
 
     <h2>2. Chrome Permissions Justification</h2>
@@ -107,7 +110,7 @@
       We never sell or share user data with ad networks or data brokers. Network calls occur strictly with:
     </p>
     <ul>
-      <li><strong>Licensing Endpoint (<code>script.google.com</code>):</strong> License key activation and periodic status verification.</li>
+      <li><strong>Licensing &amp; Diagnostics Endpoint (<code>script.google.com</code>):</strong> License key activation, periodic status verification, and optional user-initiated failure/DOM diagnostic reports.</li>
       <li><strong>Your Selected AI Provider:</strong> Direct browser-to-API calls using credentials configured by you.</li>
       <li><strong>Meesho Seller Endpoints (<code>*.meesho.com</code>, <code>*.meeshosupplyassets.com</code>):</strong> Direct user-initiated catalog image variation checks inside your logged-in Meesho session.</li>
     </ul>
