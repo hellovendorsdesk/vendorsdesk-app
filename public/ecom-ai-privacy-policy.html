@@ -62,7 +62,7 @@
   <main class="container">
     <span class="badge">Chrome Extension Privacy Policy</span>
     <h1>VendorsDesk — Ecom AI</h1>
-    <p class="meta"><strong>Effective Date:</strong> December 30, 2026 &nbsp;|&nbsp; <strong>Extension Version:</strong> 1.1.0 &nbsp;|&nbsp; <strong>Publisher:</strong> VendorsDesk</p>
+    <p class="meta"><strong>Effective Date:</strong> December 31, 2026 &nbsp;|&nbsp; <strong>Extension Version:</strong> 1.1.1 &nbsp;|&nbsp; <strong>Publisher:</strong> VendorsDesk</p>
 
     <p>
       This Privacy Policy describes how the <strong>VendorsDesk — Ecom AI</strong> Chrome extension ("Extension") handles user account registration, local AI settings, saved business presets, and active seller marketplace interactions.
@@ -75,7 +75,7 @@
     <h2>1. Information Collected &amp; How It Is Used</h2>
     <ul>
       <li>
-        <strong>License Registration &amp; 1-PC Verification:</strong> When you activate a license key, you provide your <em>Full Name</em>, <em>Registered Email</em>, <em>10-digit Mobile Number</em>, <em>City</em>, and <em>License Key</em>. The Extension generates a deterministic one-way SHA-256 <code>hardware_id</code> hash from local browser attributes so the license stays bound to one authorized device. This information is sent exclusively to our Google Apps Script licensing endpoint (<code>script.google.com</code>) to verify entitlement and prevent unauthorized sharing.
+        <strong>License Registration, Access Requests &amp; 1-PC Verification:</strong> When you activate a license key or submit an optional <em>Request Key</em> access form, you provide your <em>Full Name</em>, <em>Email</em>, <em>10-digit Mobile Number</em>, <em>City</em>, optional store note, and (when activating) your <em>License Key</em>. The Extension generates a deterministic one-way SHA-256 <code>hardware_id</code> hash from local browser attributes and an ephemeral request claim nonce so the license stays bound to one authorized device. This information is sent exclusively to our Google Apps Script licensing endpoint (<code>script.google.com</code>) to approve requests, email keys, verify entitlement, and enable automatic unlocking upon approval.
       </li>
       <li>
         <strong>Bring-Your-Own-Key (BYOK) AI Connections:</strong> Your chosen AI provider API keys, model preferences, chat history, and saved supplier presets (manufacturer, packer, HSN, pricing rules) are stored strictly in <code>chrome.storage.local</code> on your device. When you ask Ecom AI to inspect or fill fields, requests are sent directly from your browser to the AI provider you selected (such as Google Gemini, OpenAI, OpenRouter, NVIDIA NIM, Groq, Together, DeepSeek, Mistral, Anthropic, local Ollama on <code>localhost</code>, or an optional custom endpoint you explicitly approve). VendorsDesk servers never proxy or log your AI prompts or API keys.
